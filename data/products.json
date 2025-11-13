@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "name": "Laptop Gaming ASUS ROG",
+    "price": 15000000,
+    "stock": 10,
+    "description": "Laptop gaming dengan spesifikasi tinggi"
+  },
+  {
+    "id": 2,
+    "name": "iPhone 15 Pro Max",
+    "price": 20000000,
+    "stock": 5,
+    "description": "Smartphone flagship terbaru dari Apple"
+  },
+  {
+    "id": 3,
+    "name": "Sony WH-1000XM5",
+    "price": 5000000,
+    "stock": 15,
+    "description": "Headphone noise cancelling terbaik"
+  },
+  {
+    "id": 4,
+    "name": "Mechanical Keyboard",
+    "price": 1500000,
+    "stock": 20,
+    "description": "Keyboard mechanical dengan switch cherry MX"
+  },
+  {
+    "id": 5,
+    "name": "Gaming Mouse Logitech",
+    "price": 800000,
+    "stock": 25,
+    "description": "Mouse gaming dengan DPI tinggi"
+  }
+]
